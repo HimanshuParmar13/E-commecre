@@ -1,0 +1,6 @@
+{
+  "name": "Amazon Store",
+  "description": "An Amazon-inspired e-commerce platform with search, product catalog, cart, checkout, reviews, and AI purchasing assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
